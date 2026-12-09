@@ -20,6 +20,8 @@
   <meta property="og:title" content="VCuida | Saúde mais acessível para quem faz a sua empresa acontecer">
   <meta property="og:description" content="Telemedicina 24h, orientação de saúde, psicologia online, nutrição e descontos em medicamentos para os colaboradores da sua empresa. Planos a partir de R$ 7,90 por mês.">
   <link rel="stylesheet" href="assets/css/v3.css">
+  <link rel="stylesheet" href="../assets/css/anim.css">
+  <script>matchMedia('(prefers-reduced-motion: no-preference)').matches&&(document.documentElement.classList.add('anim'),setTimeout(function(){window.vcAnim||document.documentElement.classList.remove('anim')},4000))</script>
 </head>
 <body>
   <!-- ICONES -->
@@ -70,27 +72,27 @@
     <section class="s-cuidado" id="beneficios">
       <div class="frame">
         <div class="split split--cuidado">
-          <div class="split__text">
-            <span class="badge"><svg class="i" aria-hidden="true"><use href="#i-smartphone"/></svg></span>
-            <h2 class="h2 s-cuidado__title">Cuidado que começa onde o colaborador estiver</h2>
+          <div class="split__text" data-anim-children>
+            <span class="badge" data-anim="pop"><svg class="i" aria-hidden="true"><use href="#i-smartphone"/></svg></span>
+            <h2 class="h2 s-cuidado__title" data-anim>Cuidado que começa onde o colaborador estiver</h2>
             <p class="lead s-cuidado__lead">O VCUIDA oferece uma <strong>jornada de saúde digital</strong> que facilita o acesso a orientação e atendimento profissional, sem depender de deslocamentos para questões que podem ser resolvidas de forma online.</p>
           </div>
-          <figure class="photo photo--cuidado">
+          <figure class="photo photo--cuidado" data-anim="photo">
             <span class="photo__clip"><img src="../assets/img/foto-teleconsulta.webp" width="1400" height="933" loading="lazy" alt="Mulher no sofá, com uma xícara na mão, em consulta por vídeo com uma profissional de saúde no notebook"></span>
           </figure>
         </div>
 
-        <hr class="rule rule--c1">
+        <hr class="rule rule--c1" data-anim="line">
         <div class="info">
-          <div class="info__item info__item--1">
+          <div class="info__item info__item--1" data-anim>
             <svg class="i info__icon" aria-hidden="true"><use href="#i-heart-pulse"/></svg>
             <div class="info__text">
               <p>O usuário pode contar com orientação de saúde realizada por profissionais de enfermagem, disponível <strong>24 horas por dia, 7 dias por semana.</strong></p>
               <p>A partir dessa avaliação inicial, ele pode receber orientações de autocuidado ou ser direcionado ao atendimento médico mais adequado.</p>
             </div>
           </div>
-          <hr class="rule rule--c2m">
-          <div class="info__item info__item--2">
+          <hr class="rule rule--c2m" data-anim="line">
+          <div class="info__item info__item--2" data-anim>
             <svg class="i info__icon" aria-hidden="true"><use href="#i-video"/></svg>
             <div class="info__text">
               <p>As consultas com clínico geral também estão disponíveis <strong>24 horas por dia, 7 dias por semana,</strong> por videoconferência.</p>
@@ -98,9 +100,9 @@
             </div>
           </div>
         </div>
-        <hr class="rule rule--c2">
+        <hr class="rule rule--c2" data-anim="line">
 
-        <ul class="feats">
+        <ul class="feats" data-anim-children="pop">
           <li class="feat feat--1"><span class="feat__icon"><svg class="i" aria-hidden="true"><use href="#i-monitor-check"/></svg></span><span class="feat__label">Atendimento <br class="br-m">online</span></li>
           <li class="feat feat--2"><span class="feat__icon"><svg class="i" aria-hidden="true"><use href="#i-clipboard-plus"/></svg></span><span class="feat__label">Clínico geral <br class="br-m">24h por dia</span></li>
           <li class="feat feat--3"><span class="feat__icon"><svg class="i" aria-hidden="true"><use href="#i-heart-plus"/></svg></span><span class="feat__label">Orientação de <br class="br-m">saúde 24/7</span></li>
@@ -108,25 +110,25 @@
           <li class="feat feat--5"><span class="feat__icon"><svg class="i" aria-hidden="true"><use href="#i-smartphone"/></svg></span><span class="feat__label">Acesso por <br class="br-m">canais digitais</span></li>
           <li class="feat feat--6"><span class="feat__icon"><svg class="i" aria-hidden="true"><use href="#i-pill"/></svg></span><span class="feat__label">Descontos em rede de <br class="br-m">farmácias conveniadas</span></li>
         </ul>
-        <hr class="rule rule--c3">
+        <hr class="rule rule--c3" data-anim="line">
       </div>
     </section>
 
     <!-- MAIS POSSIBILIDADES -->
     <section class="s-mais">
       <div class="frame">
-        <h2 class="h2 h2--light s-mais__title">Mais possibilidades de cuidado em uma única solução</h2>
-        <div class="cards-mais">
+        <h2 class="h2 h2--light s-mais__title" data-anim>Mais possibilidades de cuidado em uma única solução</h2>
+        <div class="cards-mais" data-anim-children>
           <p class="card-mais">Dependendo do plano contratado, <strong>o VCUIDA amplia <br class="br-m">a jornada de saúde</strong> com serviços que ajudam a cuidar não apenas de uma necessidade pontual, mas da saúde e do bem-estar de forma mais completa.</p>
           <p class="card-mais">Entre os serviços disponíveis estão <strong class="b-d">psicologia online</strong>, consulta com <strong class="b-d">nutricionista</strong>, <strong class="b-d">descontos em medicamentos</strong>, <strong class="b-d">agendamento</strong> de serviços de saúde e acesso a uma <strong class="b-d">ampla rede</strong> de atendimento.</p>
         </div>
-        <hr class="rule rule--m1">
+        <hr class="rule rule--m1" data-anim="line">
         <div class="split split--tele">
-          <figure class="photo photo--tele">
+          <figure class="photo photo--tele" data-anim="photo">
             <span class="photo__clip"><img src="../assets/img/foto-medico.webp" width="1400" height="933" loading="lazy" alt="Médico com fone de ouvido e estetoscópio fazendo atendimento por vídeo no notebook"></span>
           </figure>
-          <div class="split__text">
-            <span class="badge badge--white"><svg class="i" aria-hidden="true"><use href="#i-stethoscope"/></svg></span>
+          <div class="split__text" data-anim-children>
+            <span class="badge badge--white" data-anim="pop"><svg class="i" aria-hidden="true"><use href="#i-stethoscope"/></svg></span>
             <p class="lead lead--light s-mais__tele">Na telemedicina, além do clínico geral, o atendimento pode incluir especialidades como <strong>Cardiologia</strong>, <strong>Dermatologia</strong>, <strong>Endocrinologia</strong>, <strong>Gastroenterologia</strong>, <strong>Geriatria</strong>, <strong>Medicina da <br class="br-d">Família</strong>, <strong>Neurologia</strong>, <strong>Otorrinolaringologia</strong>, <strong>Pediatria</strong>, <strong>Psiquiatria</strong> e <strong>Urologia</strong>, entre outras previstas no serviço contratado.</p>
           </div>
         </div>
@@ -137,15 +139,15 @@
     <section class="s-mental">
       <div class="frame">
         <div class="split split--mental">
-          <div class="split__text">
-            <span class="badge"><svg class="i" aria-hidden="true"><use href="#i-brain"/></svg></span>
-            <h2 class="h2 s-mental__title">VCuida Mental</h2>
+          <div class="split__text" data-anim-children>
+            <span class="badge" data-anim="pop"><svg class="i" aria-hidden="true"><use href="#i-brain"/></svg></span>
+            <h2 class="h2 s-mental__title" data-anim>VCuida Mental</h2>
             <p class="lead s-mental__lead">Para saúde mental, o atendimento psicológico é realizado online, por vídeo e voz, com profissionais habilitados, em sessões de aproximadamente 50 minutos.</p>
           </div>
-          <figure class="photo photo--mental">
+          <figure class="photo photo--mental" data-anim="photo">
             <span class="photo__clip"><img src="../assets/img/foto-psicologa.webp" width="1600" height="893" loading="lazy" alt="Psicóloga sorrindo em atendimento online com uma paciente pelo notebook"></span>
           </figure>
-          <a class="btn btn--mental" href="#planos"><span class="btn__text">Saiba mais sobre os planos</span></a>
+          <a class="btn btn--mental" data-anim href="#planos"><span class="btn__text">Saiba mais sobre os planos</span></a>
         </div>
       </div>
     </section>
@@ -153,8 +155,8 @@
     <!-- JORNADA -->
     <section class="s-jornada">
       <div class="frame">
-        <h2 class="h2 h2--light s-jornada__title">Uma jornada que pode <br class="br-m">incluir:</h2>
-        <ul class="jornada">
+        <h2 class="h2 h2--light s-jornada__title" data-anim>Uma jornada que pode <br class="br-m">incluir:</h2>
+        <ul class="jornada" data-anim-children>
           <li class="jitem"><svg class="i jitem__icon" aria-hidden="true"><use href="#i-stethoscope"/></svg><h3 class="jitem__title">Telemedicina</h3><p class="jitem__text">Clínico geral e atendimento com especialistas.</p></li>
           <li class="jitem"><svg class="i jitem__icon" aria-hidden="true"><use href="#i-heart-pulse"/></svg><h3 class="jitem__title">Orientação de saúde</h3><p class="jitem__text">Triagem e direcionamento realizados por profissionais de enfermagem.</p></li>
           <li class="jitem"><svg class="i jitem__icon" aria-hidden="true"><use href="#i-brain"/></svg><h3 class="jitem__title">Saúde mental</h3><p class="jitem__text">Atendimento psicológico online.</p></li>
@@ -168,13 +170,13 @@
     <!-- BENEFÍCIO PARA O COLABORADOR / EMPRESA -->
     <section class="s-beneficio">
       <div class="frame">
-        <h2 class="h2 s-beneficio__title">Um <span class="hl hl--1">benefício</span> para o <br class="br-m">colaborador.<br>Uma <span class="hl hl--2">solução inteligente</span> <br class="br-m">para a empresa.</h2>
-        <div class="s-beneficio__text">
+        <h2 class="h2 s-beneficio__title" data-anim>Um <span class="hl hl--1">benefício</span> para o <br class="br-m">colaborador.<br>Uma <span class="hl hl--2">solução inteligente</span> <br class="br-m">para a empresa.</h2>
+        <div class="s-beneficio__text" data-anim-children>
           <p>Oferecer acesso à saúde não precisa significar adicionar mais complexidade à gestão de benefícios.</p>
           <p>O <strong>VCUIDA</strong> foi pensado para empresas que querem ampliar sua estratégia de cuidado oferecendo <br>uma solução digital, escalável e capaz de atender diferentes perfis de colaboradores.</p>
         </div>
-        <hr class="rule rule--b1">
-        <div class="publicos">
+        <hr class="rule rule--b1" data-anim="line">
+        <div class="publicos" data-anim-children>
           <div class="publico publico--1">
             <svg class="i publico__icon" aria-hidden="true"><use href="#i-users-round"/></svg>
             <h3 class="publico__tag">Para o colaborador</h3>
@@ -186,8 +188,8 @@
             <p class="publico__text">significa contar com uma alternativa acessível para fortalecer sua proposta de benefícios e incentivar uma cultura de cuidado.</p>
           </div>
         </div>
-        <hr class="rule rule--b2">
-        <ul class="diffs">
+        <hr class="rule rule--b2" data-anim="line">
+        <ul class="diffs" data-anim-children>
           <li class="diff diff--1"><svg class="i diff__icon" aria-hidden="true"><use href="#i-smartphone"/></svg><h3 class="diff__title">100% digital</h3><p class="diff__text">Acesso simples aos serviços pelos canais disponibilizados pelo VCUIDA.</p></li>
           <li class="diff diff--2"><svg class="i diff__icon" aria-hidden="true"><use href="#i-earth"/></svg><h3 class="diff__title">Abrangência <br class="br-d">nacional</h3><p class="diff__text">Uma solução que acompanha equipes independentemente da localização.</p></li>
           <li class="diff diff--3"><svg class="i diff__icon" aria-hidden="true"><use href="#i-sparkles"/></svg><h3 class="diff__title">Cuidado além <br>da consulta</h3><p class="diff__text">Saúde física, saúde mental e serviços complementares em uma mesma jornada.</p></li>
@@ -199,8 +201,8 @@
     <!-- PLANOS -->
     <section class="s-planos" id="planos">
       <div class="frame">
-        <h2 class="h2 s-planos__title">Escolha seu plano</h2>
-        <div class="planos">
+        <h2 class="h2 s-planos__title" data-anim>Escolha seu plano</h2>
+        <div class="planos" data-anim-children>
           <article class="plano plano--mental">
             <h3 class="plano__name">VCUIDA MENTAL</h3>
             <p class="plano__from">A PARTIR DE</p>
@@ -242,19 +244,19 @@
     <!-- CTA FINAL -->
     <section class="s-cta">
       <div class="frame">
-        <h2 class="h2 s-cta__title">Cuidar das pessoas também <br>é uma decisão de negócio</h2>
-        <div class="s-cta__text">
+        <h2 class="h2 s-cta__title" data-anim>Cuidar das pessoas também <br>é uma decisão de negócio</h2>
+        <div class="s-cta__text" data-anim-children>
           <p>Com o VCUIDA, sua empresa oferece mais acesso à <br class="br-m">saúde, amplia sua estratégia de benefícios e coloca o cuidado ao alcance de mais pessoas.</p>
           <p>Encontre o plano ideal para o tamanho e as necessidades da sua empresa.</p>
         </div>
-        <a class="btn btn--cta" href="https://wa.me/5548991364002?text=Ol%C3%A1!%20Quero%20conhecer%20o%20VCUIDA." target="_blank" rel="noopener"><span class="btn__text">Quero conhecer o VCUIDA</span></a>
+        <a class="btn btn--cta" data-anim href="https://wa.me/5548991364002?text=Ol%C3%A1!%20Quero%20conhecer%20o%20VCUIDA." target="_blank" rel="noopener"><span class="btn__text">Quero conhecer o VCUIDA</span></a>
       </div>
     </section>
   </main>
 
   <footer class="footer" id="contato">
     <div class="frame">
-      <div class="footer__grid">
+      <div class="footer__grid" data-anim-children>
         <img class="footer__logo" src="../assets/img/logo-vcuida-branco.png" width="480" height="270" loading="lazy" alt="VCuida, cuidando de você">
         <div class="footer__col footer__col--contrate">
           <h2 class="footer__title">Contrate agora</h2>
@@ -270,10 +272,11 @@
           <img class="footer__vallora" src="../assets/img/vallora.svg" width="120" height="28" loading="lazy" alt="Vallora Benefícios">
         </div>
       </div>
-      <p class="footer__legal"><a href="#">Politica de privacidade e dados pessoais</a></p>
+      <p class="footer__legal" data-anim="fade"><a href="#">Politica de privacidade e dados pessoais</a></p>
     </div>
   </footer>
 
   <script src="../assets/js/main.js" defer></script>
+  <script src="../assets/js/anim.js" defer></script>
 </body>
 </html>

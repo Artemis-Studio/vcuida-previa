@@ -1,0 +1,79 @@
+/* =========================================================================
+   Animações de entrada (v1, v2 e v3)
+   - Só valem com a classe "anim" no <html>, que um script no <head> põe quando o
+     sistema não pede menos movimento. Sem JS, com "reduzir movimento" e na
+     impressão, a página aparece inteira e parada.
+   - Hero e header animam ao carregar, só com CSS (não esperam o JS).
+   - O resto entra ao rolar: assets/js/anim.js põe .is-in nos elementos marcados
+     com data-anim="up|fade|pop|line|photo" ou dentro de data-anim-children.
+   - Os keyframes só têm "from": o fim é sempre o estilo da própria página, então
+     a animação não muda posição, cor nem opacidade de nada depois que termina.
+     Por isso os movimentos usam translate/scale, que não brigam com o transform
+     de hover e clique dos botões.
+   ========================================================================= */
+@media screen and (prefers-reduced-motion: no-preference) {
+  :root {
+    --anim-ease: cubic-bezier(.16, 1, .3, 1);      /* sai rápido e assenta devagar */
+    --anim-ease-io: cubic-bezier(.65, 0, .35, 1);  /* linhas e pílulas */
+    --anim-dist: 1.5rem;
+  }
+
+  /* ---------- antes de entrar: invisível, no lugar (o JS mede a posição real) */
+  html.anim [data-anim]:not(.is-in),
+  html.anim [data-anim-children] > :not([data-anim-children]):not(.is-in) { opacity: 0; }
+
+  /* ---------- ao entrar */
+  html.anim .is-in[data-anim="up"] { animation: anim-up .9s var(--anim-ease) var(--anim-delay, 0s) backwards; }
+  html.anim .is-in[data-anim="fade"] { animation: anim-fade 1s ease-out var(--anim-delay, 0s) backwards; }
+  html.anim .is-in[data-anim="pop"] { animation: anim-pop .8s var(--anim-ease) var(--anim-delay, 0s) backwards; }
+  html.anim .is-in[data-anim="line"] { animation: anim-line 1.1s var(--anim-ease-io) var(--anim-delay, 0s) backwards; }
+  html.anim .is-in[data-anim="photo"] { animation: anim-up 1s var(--anim-ease) var(--anim-delay, 0s) backwards; }
+  html.anim .is-in[data-anim="photo"] img { animation: anim-zoom 1.6s var(--anim-ease) var(--anim-delay, 0s) backwards; }
+  html.anim [data-anim="line"] { transform-origin: 0 50%; }
+
+  /* pílula de destaque: varre da esquerda para a direita depois que o título aparece */
+  html.anim .is-in .hl { animation: anim-wipe .75s var(--anim-ease-io) calc(var(--anim-delay, 0s) + .25s) backwards; }
+  html.anim .is-in .hl ~ .hl { animation-delay: calc(var(--anim-delay, 0s) + .45s); }   /* a segunda pílula vem logo depois */
+
+  /* o que ficou para trás da tela (âncora, voltar no meio da página) aparece sem animar */
+  html.anim .anim-now,
+  html.anim .anim-now .hl,
+  html.anim .anim-now img { animation: none !important; }
+
+  /* ---------- header: só o conteúdo, para o fundo não piscar */
+  html.anim .header__logo,
+  html.anim .header__toggle,
+  html.anim .nav__link,
+  html.anim .portal,
+  html.anim .header__portal,
+  html.anim .header__cta { animation: anim-fade .8s ease-out .1s backwards; }
+
+  /* ---------- hero da v1 e da v3 */
+  html.anim .hero__img { animation: anim-up 1s var(--anim-ease) backwards; }
+  html.anim .hero__v { animation: anim-fade 1.6s ease-out .3s backwards; }
+  html.anim .hero__line { transform-origin: 0 50%; animation: anim-line 1.1s var(--anim-ease-io) .35s backwards; }
+  html.anim .hero__title { animation: anim-up 1s var(--anim-ease) .15s backwards; }
+  html.anim .btn--hero { animation: anim-up 1s var(--anim-ease) .35s backwards; }
+
+  /* ---------- hero da v2 */
+  html.anim .hero__text > * { animation: anim-up 1s var(--anim-ease) .1s backwards; }
+  html.anim .hero__text > :nth-child(2) { animation-delay: .18s; }
+  html.anim .hero__text > :nth-child(3) { animation-delay: .26s; }
+  html.anim .hero__text > :nth-child(4) { animation-delay: .34s; }
+  html.anim .hero__text > :nth-child(5) { animation-delay: .42s; }
+  html.anim .hero__media { animation: anim-up 1.1s var(--anim-ease) .1s backwards; }
+
+  /* pílula do título do hero (as duas) */
+  html.anim .hero__title .hl { animation: anim-wipe .8s var(--anim-ease-io) .7s backwards; }
+}
+
+@keyframes anim-up { from { opacity: 0; translate: 0 var(--anim-dist); } }
+@keyframes anim-fade { from { opacity: 0; } }
+@keyframes anim-pop { from { opacity: 0; scale: .9; translate: 0 .75rem; } }
+@keyframes anim-line { from { scale: 0 1; } }
+@keyframes anim-zoom { from { scale: 1.15; } }
+/* recorte com folga de .6em: a pílula da v1/v3 passa um pouco da palavra */
+@keyframes anim-wipe {
+  from { clip-path: inset(-.6em calc(100% + .6em) -.6em -.6em); }   /* largura zero: nada da pílula antes da hora */
+  to { clip-path: inset(-.6em -.6em -.6em -.6em); }
+}
